@@ -26,8 +26,8 @@ L'entreprise fournit des fichiers CSV contenant des informations sur les stocks 
 ## Génération de rapport
 - Regroupe les données par catégorie.
 - Calcule :
- - La somme des quantités par catégorie.
- - La moyenne des prix par catégorie.
+-- La somme des quantités par catégorie.
+-- La moyenne des prix par catégorie.
 - Sauvegarde le rapport dans un fichier CSV.
 # Contraintes et prérequis
 ## Prérequis techniques :

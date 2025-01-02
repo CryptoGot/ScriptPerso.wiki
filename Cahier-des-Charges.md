@@ -25,7 +25,7 @@ L'entreprise fournit des fichiers CSV contenant des informations sur les stocks 
 - Recherche par catégorie : Retourne tous les produits d'une catégorie donnée.
 ## Génération de rapport
 - Regroupe les données par catégorie.
-- Calcule :
+- Calcule :  
   La somme des quantités par catégorie.  
   La moyenne des prix par catégorie.
 - Sauvegarde le rapport dans un fichier CSV.

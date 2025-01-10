@@ -7,7 +7,7 @@ Cette fonctionnalité permet de fusionner plusieurs fichiers CSV contenant des i
 Chaque fichier est vérifié pour s’assurer qu’il contient les colonnes obligatoires ('product', 'category', 'quantity', 'price'). En cas d’erreur (colonnes manquantes, fichier vide), un message d’avertissement est affiché.
 3. Utilité :  
 Facilite la centralisation des données, réduisant les erreurs et améliorant l'efficacité dans la gestion des stocks.
-## Génération de rapport
+## Recherche par produit ou catégorie
 
 1. Description fonctionnelle :
 Permet de rechercher rapidement les informations relatives à un produit spécifique ou à tous les produits appartenant à une catégorie donnée
@@ -16,7 +16,7 @@ En ligne de commande, l’utilisateur peut spécifier un produit ou une catégor
 3. Utilité :
 Idéal pour les gestionnaires d’inventaire qui souhaitent accéder à des informations précises sans parcourir manuellement de grands fichiers.
 
-## Gestion robuste des erreurs
+## Génération de rapport
 1. Description fonctionnelle :
 Cette fonctionnalité génère un rapport récapitulatif des stocks par catégorie, incluant la somme des quantités et la moyenne des prix.
 2. Détails techniques :

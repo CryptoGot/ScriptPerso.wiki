@@ -1,20 +1,12 @@
 # Fonctionnalités SMART
 Le programme est conçu pour automatiser et optimiser la gestion des stocks en entreprise. Voici une description détaillée de ses principales fonctionnalités :
 ## Fusion des fichiers CSV
-1. Description fonctionnelle :
+1. Description fonctionnelle :  
 Cette fonctionnalité permet de fusionner plusieurs fichiers CSV contenant des informations sur les produits, les catégories, les quantités et les prix en un seul fichier consolidé.
-2. Détails techniques :
+2. Détails techniques :  
 Chaque fichier est vérifié pour s’assurer qu’il contient les colonnes obligatoires ('product', 'category', 'quantity', 'price'). En cas d’erreur (colonnes manquantes, fichier vide), un message d’avertissement est affiché.
-3. Utilité :
+3. Utilité :  
 Facilite la centralisation des données, réduisant les erreurs et améliorant l'efficacité dans la gestion des stocks.
-
-
-##  Recherche par produit ou catégorie
-- Spécifique : Permet de rechercher rapidement les informations d’un produit spécifique ou de tous les produits appartenant à une catégorie donnée.
-- Mesurable : Affiche les résultats pertinents en ligne de commande, avec un retour utilisateur si aucun résultat n'est trouvé.
-- Atteignable : Le programme garantit une réponse rapide même pour de grands fichiers grâce à l’utilisation optimisée de la bibliothèque pandas.
-- Réaliste : Fonction essentielle pour les entreprises souhaitant accéder rapidement à des informations spécifiques sur leurs stocks.
-- Temporel : Les résultats de la recherche sont affichés immédiatement après exécution.
 ## Génération de rapport
 
 1. Description fonctionnelle :
